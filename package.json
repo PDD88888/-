@@ -1,0 +1,1 @@
+{\n  "name": "chat-record-analyzer",\n  "version": "1.0.0",\n  "description": "A tool for analyzing chat records.",\n  "main": "index.js",\n  "scripts": {\n    "test": "echo 'No tests specified' && exit 1"\n  },\n  "author": "PDD88888",\n  "license": "ISC"\n}
